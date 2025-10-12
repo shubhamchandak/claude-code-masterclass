@@ -53,6 +53,7 @@ A complete task management REST API with CRUD operations, validation, and error 
 - ✅ **Input Validation** - Protecting your API from bad data
 - ✅ **Error Handling** - Professional error responses
 - ✅ **Environment Configuration** - Using .env files properly
+- ✅ **Connecting Frontend to Backend** - (Optional) Link Project 0 frontend to this API
 
 **Tech Stack:** Node.js, Express, PostgreSQL
 **Time:** 45 minutes
@@ -65,8 +66,9 @@ A complete task management REST API with CRUD operations, validation, and error 
 - PUT /api/tasks/:id - Update task
 - DELETE /api/tasks/:id - Delete task
 - Filtering and pagination
+- **Optional:** Connect Project 0 frontend for full-stack experience
 
-**Outcome:** Professional backend API you can show employers.
+**Outcome:** Professional backend API you can show employers. Optional: Complete full-stack app when connected to Project 0 frontend!
 
 ---
 

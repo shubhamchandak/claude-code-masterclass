@@ -282,6 +282,26 @@ More importantly, look at what you learned. Backend architecture with proper fol
 
 You did this in forty-five minutes with Claude's help. Without Claude, this would take a full day or more.
 
+Now here's something really cool - an optional bonus step. Remember the task manager frontend we built in Project 0? Let's connect it to this real API! This shows you how frontend and backend work together in real full-stack applications.
+
+Navigate to your Project 0 folder. Start Claude Code there: claude.
+
+Type: "I want to connect this frontend to my TaskMaster API that's deployed at https://your-taskmaster-api-url.railway.app. Update the JavaScript to call the real API endpoints instead of the in-memory backend. The API endpoints are: GET /api/tasks, POST /api/tasks, PUT /api/tasks/:id, and DELETE /api/tasks/:id."
+
+Claude updates your frontend JavaScript. It's now using fetch to call your production API. All the create, read, update, delete operations now go to the real PostgreSQL database.
+
+We also need to update the TaskMaster API to allow CORS from your Project 0 frontend URL. Navigate back to the taskmaster-api folder.
+
+Type: "Add CORS configuration to allow requests from my Project 0 frontend URL at https://your-project-0-url.railway.app."
+
+Claude updates the CORS middleware to whitelist your Project 0 URL. Redeploy the API: railway up.
+
+Now let's test it! Open your Project 0 frontend (either locally or the deployed Railway URL). Add a task. It's now stored in PostgreSQL on your TaskMaster API! Refresh the page - the task persists because it's in a real database, not in memory. Mark it complete. Delete it. Everything works through the API with proper persistence!
+
+This is the beauty of the course structure - each project stands alone for learning, but they can also connect! You now have a complete full-stack application: the beautiful, simple frontend from Project 0 connected to the professional, production-ready backend from Project 1.
+
+This connection is completely optional, but it demonstrates a key concept: you can build frontends and backends separately, then connect them through REST APIs. This is exactly how modern web development works - frontend teams and backend teams can work independently as long as they agree on the API contract.
+
 In the next video, we're building DataVault, where you'll learn advanced database concepts and MCP integration. That's where things get really interesting. I'll see you there.
 
 ---
